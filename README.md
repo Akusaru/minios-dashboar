@@ -1,3 +1,8 @@
+
+<img width="1914" height="906" alt="main" src="https://github.com/user-attachments/assets/b8e5fa1d-eb49-46ab-a3fa-7c0f86ec4f87" />
+
+
+
 # MiniOS Dashboard
 
 PHP + SQLite dashboard for Linux homelabs, with a public read-only overview and bookmarks, plus authenticated system monitoring, Docker container controls, Compose project deployment and metric history.
