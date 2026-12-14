@@ -2,7 +2,7 @@
 
 PHP + SQLite dashboard for Linux homelabs, with a public read-only overview and bookmarks, plus authenticated system monitoring, Docker container controls, Compose project deployment and metric history.
 
-## Quick start (Orange Pi)
+## Quick start (Orange Pi / CasaOS)
 
 1. Copy this directory to the Orange Pi.
 2. Edit `docker-compose.yml`: change port `8090` if needed. Set `ADMIN_USER` and replace `ADMIN_PASSWORD` in `docker-compose.yml` with a unique strong password (at least 16 random characters) before first launch. The sample placeholder must be changed.
