@@ -1,8 +1,10 @@
 
 <img width="1914" height="906" alt="main" src="https://github.com/user-attachments/assets/b8e5fa1d-eb49-46ab-a3fa-7c0f86ec4f87" />
-
-
-
+<img width="1917" height="905" alt="Docker" src="https://github.com/user-attachments/assets/d5fb6561-3dc1-4bd0-943d-54750ffc75b6" />
+<img width="1898" height="906" alt="Compose" src="https://github.com/user-attachments/assets/f1f20126-6226-42b5-9c32-2ac000dc6181" />
+<img width="1917" height="909" alt="link" src="https://github.com/user-attachments/assets/00658dd8-eecb-48ad-a919-f6c0fc93282d" />
+<img width="1898" height="908" alt="info" src="https://github.com/user-attachments/assets/74248664-ad72-4126-817f-2d52c1cef5c5" />
+<img width="1917" height="908" alt="config" src="https://github.com/user-attachments/assets/4e4379bf-a8e4-4abb-8386-93b15774f3b4" />
 # MiniOS Dashboard
 
 PHP + SQLite dashboard for Linux homelabs, with a public read-only overview and bookmarks, plus authenticated system monitoring, Docker container controls, Compose project deployment and metric history.
